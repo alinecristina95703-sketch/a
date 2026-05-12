@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@100..900&display=swap');
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-brand-forest: #4F7942;
+  --color-brand-dark: #2D362E;
+  --color-brand-page: #F7F9F6;
+  --color-brand-border: #DDE4DC;
+  --color-brand-light: #E8EDE7;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-page text-brand-dark font-sans antialiased;
+  }
+}
+
+.pill-image {
+  @apply rounded-tr-[80px] rounded-bl-[80px] aspect-3/4 object-cover;
+}
+
+.card-geometric {
+  @apply bg-white border border-brand-border hover:border-brand-forest transition-colors duration-300;
+}
+
+.nav-link {
+  @apply text-sm font-medium uppercase tracking-widest hover:text-brand-forest transition-colors;
+}
+
+.nav-link-active {
+  @apply text-sm font-medium uppercase tracking-widest text-brand-forest border-b-2 border-brand-forest pb-1;
+}
